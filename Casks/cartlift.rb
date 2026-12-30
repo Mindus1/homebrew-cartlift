@@ -1,6 +1,6 @@
 cask "cartlift" do
-  version "0.1.3"
-  sha256 "d1ad251fd77d7d8ee75cbf0359ee494b949b3e4da5c21c3158e01ee0ab3d71ba"
+  version "0.2.0"
+  sha256 "b99711414c3815b792a5679569b5037e5e4935caa0def3282b56d4e1c6f7c3df"
 
   url "https://github.com/Mindus1/cartlift/releases/download/v#{version}/Cartlift-v#{version}-macos-universal.dmg"
   name "Cartlift"
