@@ -1,11 +1,11 @@
 cask "cartlift" do
-  version "0.2.1"
-  sha256 "532c2ff0e55f4c74d04b77d1f1b1c8af305b06f370f03a75b1ea644b8abdf885"
+  version "0.2.2"
+  sha256 "8b208605da9670d6f485af6b7a18f9491c50e3f38c583d106caa2d522dfe09aa"
 
-  url "https://github.com/Mindus1/cartlift/releases/download/v#{version}/Cartlift-v#{version}-macos-universal.dmg"
+  url "https://github.com/ferrichrome/cartlift/releases/download/v#{version}/Cartlift-v#{version}-macos-universal.dmg"
   name "Cartlift"
   desc "Extracts and converts Nintendo Switch game packages"
-  homepage "https://github.com/Mindus1/cartlift"
+  homepage "https://github.com/ferrichrome/cartlift"
 
   livecheck do
     url :url
@@ -17,11 +17,16 @@ cask "cartlift" do
 
   app "Cartlift.app"
 
+  # Up to 0.2.1 the ID was another one.
   zap trash: [
     "~/Library/Application Support/Cartlift",
+    "~/Library/Caches/io.github.ferrichrome.cartlift",
     "~/Library/Caches/io.github.mindus1.cartlift",
+    "~/Library/HTTPStorages/io.github.ferrichrome.cartlift",
     "~/Library/HTTPStorages/io.github.mindus1.cartlift",
+    "~/Library/Preferences/io.github.ferrichrome.cartlift.plist",
     "~/Library/Preferences/io.github.mindus1.cartlift.plist",
+    "~/Library/Saved Application State/io.github.ferrichrome.cartlift.savedState",
     "~/Library/Saved Application State/io.github.mindus1.cartlift.savedState",
   ]
 
